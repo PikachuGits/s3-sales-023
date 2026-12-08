@@ -1,0 +1,1 @@
+# This React and TypeScript delivery has no Python runtime dependencies.
